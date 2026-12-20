@@ -2,3 +2,7 @@
 /.gradle/
 /build/
 /build/classes/java/main/
+
+# Local game and IDE data (already tracked files need `git rm -r --cached` to stop being tracked)
+/run/
+/.idea/

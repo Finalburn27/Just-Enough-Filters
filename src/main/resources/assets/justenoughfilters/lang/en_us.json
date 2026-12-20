@@ -1,5 +1,8 @@
 {
   "itemGroup.justenoughfilters": "Example Mod Tab",
   "block.justenoughfilters.example_block": "Example Block",
-  "item.justenoughfilters.example_item": "Example Item"
+  "item.justenoughfilters.example_item": "Example Item",
+  "item.justenoughfilters.glyph_test_ping": "Glyph of Test Ping",
+  "justenoughfilters.glyph_name.glyph_test_ping": "Test Ping",
+  "justenoughfilters.glyph_desc.glyph_test_ping": "Test glyph. Shows a message above the hotbar naming whatever the spell hits."
 }
