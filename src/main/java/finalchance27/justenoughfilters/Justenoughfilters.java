@@ -1,6 +1,7 @@
 package finalchance27.justenoughfilters;
 
 import com.mojang.logging.LogUtils;
+import finalchance27.justenoughfilters.glyph.JefGlyphs;
 import net.minecraft.client.Minecraft;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -62,6 +63,10 @@ public class Justenoughfilters {
     // The constructor for the mod class is the first code that is run when your mod is loaded.
     // FML will recognize some parameter types like IEventBus or ModContainer and pass them in automatically.
     public Justenoughfilters(IEventBus modEventBus, ModContainer modContainer) {
+        // Ars Nouveau creates the glyph items when the item registry event fires,
+        // so glyphs must be registered here in the constructor, not in common setup.
+        JefGlyphs.registerAll();
+
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
 
